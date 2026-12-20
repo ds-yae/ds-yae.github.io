@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>デイサービス八重</title>
+<meta name="description" content="茨木市・阪急総持寺駅から徒歩3分。個性と感性を活かせる、定員18名の地域密着型デイサービス八重です。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&family=Shippori+Mincho:wght@600&family=Noto+Sans+JP:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: やさしく、落ち着いて、誇らしく。家族とケアマネが安心して読める声。
+   IDEA: ロゴの「器に咲く花」。人生を受け止める器と、そこに咲く一人ひとり。
+   PICTURE: 大きなロゴマークに桜の花びらがゆっくり舞う最初の画面。
+   COLOUR and TYPE: 白地、桜ピンクと若葉グリーン、器の焦げ茶。見出しZen Maru Gothic、伍箇条はShippori Mincho。
+   LAYOUT: 最初の画面は言葉と絵が左右に、スマホでは縦。数字の帯、伍箇条、特色、流れ、案内、アクセスの順。 */
+:root{color-scheme:light;--bg:#fff;--soft:#fdf2f5;--leaf:#eaf6ea;--pink:#d9467a;--pink2:#f3b6c9;--green:#2f9e4a;--ink:#3b2620;--sub:#6e5a54;--line:#f0dfe4;--chk:#fff4c2}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 "Noto Sans JP",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Zen Maru Gothic","Noto Sans JP",sans-serif;font-weight:700;line-height:1.3;text-wrap:balance;margin:0}
+h2{font-size:clamp(26px,3.4vw,36px);margin-bottom:.6em}
+h3{font-size:19px}
+p{margin:0 0 1em}
+a{color:var(--pink)}
+.band{padding:clamp(40px,6vw,88px) max(5vw,18px)}
+.in{max-width:1120px;margin:0 auto}
+.draft{background:var(--chk);color:#5c4700;font-size:13px;text-align:center;padding:6px 12px}
+.chk{background:var(--chk);color:#5c4700;border-radius:4px;padding:0 .35em;font-size:.86em;white-space:nowrap}
+/* header */
+header{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;gap:16px;padding:8px max(4vw,14px);max-width:1240px;margin:0 auto}
+.hd img{height:52px;width:auto}
+nav{display:flex;gap:4px;overflow-x:auto;flex:1;justify-content:flex-end}
+nav a{flex:none;color:var(--ink);text-decoration:none;padding:12px 10px;font-size:15px;border-radius:8px}
+nav a:hover,nav a:focus-visible{background:var(--soft);outline:none}
+.tel{flex:none;background:var(--pink);color:#fff;text-decoration:none;border-radius:999px;padding:10px 18px;font-weight:600;white-space:nowrap}
+/* hero */
+.hero{background:linear-gradient(180deg,#fff 0%,var(--soft) 100%);position:relative;overflow:hidden}
+.hg{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(34px,5.4vw,58px);color:var(--ink);letter-spacing:.02em}
+.hero h1 span{display:block;font-size:.5em;color:var(--sub);margin-top:.5em;font-weight:500}
+.lead{font-size:17px;margin-top:1.2em;color:var(--sub)}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;text-decoration:none;font-weight:600}
+.b1{background:var(--pink);color:#fff}.b2{background:#fff;color:var(--ink);border:2px solid var(--pink2)}
+.art{position:relative;aspect-ratio:1/1;max-height:520px}
+.art .disc{position:absolute;inset:6%;border-radius:50%;background:radial-gradient(circle at 40% 35%,#fff 0%,#fde6ee 60%,#f9d3df 100%);box-shadow:0 30px 60px -30px rgba(217,70,122,.45)}
+.art img{position:absolute;left:12%;top:22%;width:76%;height:auto}
+.art svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.pt{animation:fall linear infinite}
+@keyframes fall{0%{transform:translate(0,-40px) rotate(0)}100%{transform:translate(-60px,560px) rotate(260deg)}}
+@media(prefers-reduced-motion:reduce){.pt{animation:none}html{scroll-behavior:auto}}
+/* news */
+.news{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 22px;margin-top:-28px;position:relative;z-index:2;box-shadow:0 10px 30px -22px rgba(59,38,32,.4)}
+.news h2{font-size:18px;margin:0 0 8px}
+.news ul{list-style:none;margin:0;padding:0}
+.news li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:12px;padding:8px 0;border-top:1px dashed var(--line)}
+.news time{color:var(--sub);white-space:nowrap}
+.note{font-size:13px;color:var(--sub);margin-top:8px}
+/* numbers */
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:8px}
+.num{background:#fff;border-radius:16px;padding:20px 16px;text-align:center;border:1px solid var(--line)}
+.num b{display:block;font-family:"Zen Maru Gothic",sans-serif;font-size:clamp(34px,4vw,48px);color:var(--pink);line-height:1.1;white-space:nowrap}
+.num b small{font-size:.42em;color:var(--ink);margin-left:2px}
+.num span{font-size:14px;color:var(--sub)}
+/* gokajo */
+.gk{background:var(--soft)}
+.five{display:flex;flex-direction:row-reverse;justify-content:center;gap:clamp(10px,2vw,22px);margin:10px 0 18px}
+.five div{writing-mode:vertical-rl;font-family:"Shippori Mincho",serif;font-size:clamp(20px,2.2vw,26px);background:#fff;border-radius:14px;padding:22px 14px;min-height:300px;box-shadow:0 8px 24px -18px rgba(217,70,122,.6);line-height:1.6}
+.five em{font-style:normal;color:var(--pink);display:block;margin-left:.5em}
+.gkimg{display:block;width:100%;max-width:880px;height:auto;margin:10px auto 18px;border-radius:14px;box-shadow:0 10px 30px -20px rgba(217,70,122,.6)}
+.recs{list-style:none;margin:0;padding:0;max-width:720px}.recs li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}.recs time{color:var(--sub);white-space:nowrap}
+.motto{font-size:14px;color:var(--sub);text-align:center}
+.life{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:22px 0 0;padding:0;list-style:none}.life li{background:var(--soft);border-radius:14px;padding:14px 16px}.life b{display:block;color:var(--pink);font-family:"Zen Maru Gothic",sans-serif;font-size:18px}
+.menu{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:10px}.menu div{background:#fff;border:1px solid #d8ecd9;border-radius:16px;padding:18px 20px}.menu h3{color:var(--green);margin-bottom:6px}.menu p{margin:0;color:var(--sub);font-size:15px;line-height:2}
+.flow h3{margin:0 0 10px;font-size:17px}.flow+.flow{margin-top:18px}
+.mapimg{display:block;width:100%;height:auto;border-radius:12px;margin:4px 0 14px}
+/* features */
+.feat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{border:1px solid var(--line);border-radius:16px;padding:22px;background:#fff}
+.card h3{margin-bottom:8px;color:var(--ink)}
+.card p{margin:0;color:var(--sub);font-size:15px}
+.ico{width:44px;height:44px;border-radius:12px;background:var(--leaf);display:grid;place-items:center;margin-bottom:12px}
+.ico svg{width:26px;height:26px;stroke:var(--green);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+/* staff */
+.staff{background:linear-gradient(180deg,#fff,var(--leaf))}
+.roles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:10px}
+.role{background:#fff;border-radius:16px;padding:22px;border:1px solid #d8ecd9}
+.ph{aspect-ratio:4/3;border-radius:12px;background:repeating-linear-gradient(45deg,#f6fbf6 0 10px,#eef7ee 10px 20px);display:grid;place-items:center;color:#6c8f6f;font-size:13px;margin-bottom:14px;text-align:center;padding:8px}
+.role ul{margin:.4em 0 0;padding-left:1.2em;color:var(--sub);font-size:15px}
+/* day */
+.day{list-style:none;margin:0;padding:0;max-width:720px}
+.day li{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:16px;padding:14px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.day .t{font-family:"Zen Maru Gothic",sans-serif;font-size:22px;color:var(--pink);white-space:nowrap}
+.day b{display:block}
+.day span{color:var(--sub);font-size:15px}
+/* guide */
+.gd{background:var(--soft)}
+.g2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden}
+th,td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{width:7.5em;background:#fff8fa;font-weight:600;white-space:nowrap}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0}
+.steps li{counter-increment:s;background:#fff;border-radius:14px;padding:14px 16px 14px 56px;position:relative;margin-bottom:10px}
+.steps li::before{content:counter(s);position:absolute;left:14px;top:12px;width:30px;height:30px;border-radius:50%;background:var(--pink);color:#fff;display:grid;place-items:center;font-weight:700}
+/* access */
+.ac{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}
+.map{border-radius:16px;background:var(--leaf);padding:24px;border:1px solid #d8ecd9}
+.big{font-family:"Zen Maru Gothic",sans-serif;font-size:clamp(26px,3vw,34px);color:var(--pink);text-decoration:none;white-space:nowrap}
+footer{background:var(--ink);color:#f4e9e6;padding:36px max(5vw,18px);font-size:14px}
+footer .in{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:center}
+footer img{height:56px;background:#fff;border-radius:10px;padding:6px 10px}
+@media(max-width:860px){.life,.menu{grid-template-columns:minmax(0,1fr)}.hg,.g2,.ac{grid-template-columns:minmax(0,1fr)}.nums{grid-template-columns:repeat(2,minmax(0,1fr))}.feat,.roles{grid-template-columns:minmax(0,1fr)}.art{max-width:420px;margin:0 auto;width:100%}}
+@media(max-width:600px){#name .in{grid-template-columns:minmax(0,1fr)!important}#name img{max-width:200px}.hd{flex-wrap:wrap;gap:6px}.hd img{height:42px}nav{order:3;flex-basis:100%;justify-content:flex-start}.tel{margin-left:auto;padding:8px 14px}
+.five{flex-direction:column}.five div{writing-mode:horizontal-tb;min-height:0;padding:14px 18px}.five em{display:inline;margin:0 .6em 0 0}
+.news li,.day li{grid-template-columns:minmax(0,1fr);gap:2px}th{width:6em}}
+</style>
+</head>
+<body>
+
+<header><div class="hd">
+  <a href="#top" aria-label="デイサービス八重 トップ"><img src="logo.png" alt="八重 Yae"></a>
+  <nav aria-label="ページ内メニュー">
+    <a href="#about">八重について</a><a href="#name">名前の由来・ごあいさつ</a><a href="#feature">特色</a><a href="#day">一日の流れ</a><a href="#guide">ご利用案内</a><a href="#community">地域とのつながり</a><a href="#access">アクセス</a>
+  </nav>
+  <a class="tel" href="tel:0726656168">072-665-6168</a>
+</div></header>
+
+<main id="top">
+<section class="band hero" id="about">
+  <div class="in hg">
+    <div>
+      <h1>うちらしく、生きるねん。<span>個性と感性を活かせるデイ</span></h1>
+      <p class="lead">デイサービス八重は、茨木市・阪急総持寺駅から歩いて3分の、定員18名の小さなデイサービスです。介護福祉士や理学療法士など、長く現場を見てきた職員が、お一人おひとりの「これまで」と「これから」に合わせたケアをお届けします。</p>
+      <div class="btns"><a class="btn b1" href="#guide">ご利用までの流れ</a><a class="btn b2" href="#access">見学・体験のお問い合わせ</a></div>
+    </div>
+    <div class="art" aria-hidden="true">
+      <div class="disc"></div>
+      <img src="mark.png" alt="">
+      <svg viewBox="0 0 500 500"><defs><path id="pe" d="M0 -10 C7 -10 11 -2 9 6 C7 11 2 12 0 9 C-2 12 -7 11 -9 6 C-11 -2 -7 -10 0 -10 Z" fill="#f3b6c9"/></defs>
+        <g><use href="#pe" class="pt" x="120" y="0" style="animation-duration:14s"/><use href="#pe" class="pt" x="300" y="-20" style="animation-duration:18s;animation-delay:-6s"/><use href="#pe" class="pt" x="440" y="10" style="animation-duration:16s;animation-delay:-11s"/><use href="#pe" class="pt" x="230" y="-10" style="animation-duration:20s;animation-delay:-3s;opacity:.7"/><use href="#pe" class="pt" x="380" y="-30" style="animation-duration:22s;animation-delay:-15s;opacity:.6"/></g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<div class="in" style="padding:0 max(5vw,18px)">
+  <section class="news" aria-labelledby="nh">
+    <h2 id="nh">お知らせ</h2>
+    <ul id="news"><li><time>2026/12/21</time><span>ホームページを公開しました。</span></li></ul>
+  </section>
+</div>
+
+<section class="band gk" aria-labelledby="gh">
+  <div class="in">
+    <h2 id="gh" style="text-align:center">八重 伍箇条</h2>
+    <img class="gkimg" src="gokajo.jpg" alt="八重 伍箇条。壱 過去とこれからの人生に寄り添う。弐 その人に合ったケアを。参 職員の「ありがとう」を感じて頂く。肆 利用者様と家族様と共に創る。伍 【うち】らしく生きるねん。" width="1600" height="968">
+    <p class="motto">運営　株式会社一想生（ひとおもい）　一途に想う　ひとを想う　生きるを想う</p>
+  </div>
+</section>
+
+<section class="band" id="name" aria-labelledby="nm">
+  <div class="in" style="display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:28px;align-items:center">
+    <img src="plate.jpg" alt="桜の花と「八重」「一想生」の文字をかたどった陶板" width="900" height="539" style="width:100%;height:auto;border-radius:14px">
+    <div>
+      <h2 id="nm">「八重」という名前に込めた想い</h2>
+      <p>八重は、よい出会いのご縁があり、それが末広がり重なるところ。</p>
+      <h3 style="margin:22px 0 8px">ごあいさつ</h3>
+      <p>平素より格別のお引き立てを、ありがとうございます。</p>
+      <p>株式会社一想生（ひとおもい）は、一途にひとを想い・創り・共に歩いて生き、こころ豊かな地域社会創りに取り組んでまいります。</p>
+      <p style="margin:0">今後とも、みなさまのご期待に応えるべく、全スタッフで邁進してまいります。</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="feature">
+  <div class="in">
+    <h2>八重が大切にしていること</h2>
+    <div class="feat">
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="3.5"/><path d="M5 20c1-4 4-6 7-6s6 2 7 6"/></svg></div><h3>お一人おひとりのプログラム</h3><p>その方の体と暮らしに合わせて、個別にプログラムを組み立てます。</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="8" cy="9" r="3"/><circle cx="16" cy="9" r="3"/><path d="M3 20c.8-3 2.8-5 5-5s4.2 2 5 5M11 20c.8-3 2.8-5 5-5s4.2 2 5 5"/></svg></div><h3>専門職が力を合わせて</h3><p>認知症、高次脳機能障害、精神疾患、麻痺のある方にも、専門職と協力してケアします。</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 12h16a8 8 0 0 1-16 0zM8 8c0-2 1-3 2-4M12 8c0-2 1-3 2-4"/></svg></div><h3>管理栄養士監修の昼食</h3><p>たんぱく質約20gを目安にした、体づくりを支えるお昼ごはんです。</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M3 12h18v3a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5zM6 12V6a2 2 0 0 1 4 0"/></svg></div><h3>一人ずつの個浴</h3><p>お一人ずつ、ゆったり入っていただけるお風呂です。</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M7 4h10v6H7zM5 10h14l-2 6H7zM9 16v4M15 16v4"/></svg></div><h3>左右どちらの麻痺にも</h3><p>右側・左側どちらに麻痺があっても使いやすいトイレを備えています。</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M3 16V8h11v8M14 11h4l3 3v2h-7"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg></div><h3>茨木市内は送迎つき</h3><p>送迎車3台（うちリフト付き2台）で、ご自宅までお迎えに行きます。</p></div>
+    </div>
+    <ul class="life">
+      <li><b>入浴</b>自宅でもはいれるようになろう　〜八重の湯で〜</li>
+      <li><b>食事</b>体づくりは八重の食事から</li>
+      <li><b>運動</b>ひとりひとりに合ったプログラムで</li>
+      <li><b>行事</b>笑顔いっぱい盛りだくさん</li>
+      <li><b>趣味</b>新しい自分に会えるよ</li>
+      <li><b>レクリエーション</b>毎日ワクワク　何が起こるか分からない</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band" id="menu" style="padding-top:0;background:linear-gradient(180deg,#fff,var(--leaf))">
+  <div class="in">
+    <h2>チャレンジメニュー</h2>
+    <p>その日の体調や「やってみたい」に合わせて、選んで取り組めます。</p>
+    <div class="menu">
+      <div><h3>脳トレ</h3><p>計算、ナンプレ、クロスワード、点つなぎ、漢字の読み、漢字パズル、書字、間違い探し、塗り絵、タングラム、コース立方体</p></div>
+      <div><h3>運動</h3><p>平行棒、歩行、棒体操、チューブ運動、ステッパー、ペダルこぎ、ボール運動（背・膝）、足輪、ぎっこん、タオルスライド・キャスター、サンディング、前かがみ・ねじり、ボタン、ピンチング、ペグ、紐結び・チャック、キャップ、箸練習、木・牛乳パック積み、発声</p></div>
+      <div><h3>趣味活動</h3><p>編み物、裁縫、物作り、カレンダー作り、習字、絵、ちぎり絵、切り絵、折り紙、囲碁・将棋、オセロ、パズル、料理、音楽</p></div>
+    </div>
+    <p class="note">この他にも、やりたいこと・やってみたいことがあれば、遠慮なくおっしゃってください。</p>
+  </div>
+</section>
+
+<section class="band" id="day" style="padding-top:0">
+  <div class="in">
+    <h2>一日の流れ</h2>
+    <ol class="day">
+      <li><span class="t">9:30</span><div><b>お迎え</b><span>ご自宅まで送迎車でお迎えに行きます。</span></div></li>
+      <li><span class="t">10:00</span><div><b>健康チェック・体操・個別機能訓練</b><span>その日の体調を確かめてから、お一人おひとりのプログラムへ。入浴・趣味活動も。</span></div></li>
+      <li><span class="t">12:00</span><div><b>口腔体操・昼食・口腔ケア</b><span>管理栄養士監修のお昼ごはん。</span></div></li>
+      <li><span class="t">13:00</span><div><b>体操・運動</b><span>入浴・趣味活動も。</span></div></li>
+      <li><span class="t">14:00</span><div><b>レクリエーション・イベント</b><span>毎日ワクワク、みんなで楽しみます。</span></div></li>
+      <li><span class="t">15:00</span><div><b>おやつ</b><span>ひと休みの時間です。</span></div></li>
+      <li><span class="t">16:00頃</span><div><b>お送り</b><span>16時頃から順にご自宅までお送りします。</span></div></li>
+    </ol>
+    <p class="note">入浴（個浴）は、その日によって午前か午後に入っていただきます。</p>
+  </div>
+</section>
+
+<section class="band gd" id="guide">
+  <div class="in">
+    <h2>ご利用案内</h2>
+    <div class="g2">
+      <table>
+        <tr><th>サービス</th><td>地域密着型通所介護（定員18名）</td></tr>
+        <tr><th>事業所番号</th><td>2794200747</td></tr>
+        <tr><th>対象の方</th><td>茨木市にお住まいで、要介護1〜5・要支援1・2の認定を受けた方（40〜64歳で特定疾病による方も）</td></tr>
+        <tr><th>営業日</th><td>月曜から土曜・祝日</td></tr>
+        <tr><th>時間</th><td>9:00から17:00</td></tr>
+        <tr><th>お休み</th><td>日曜日、12/30から1/3</td></tr>
+        <tr><th>送迎</th><td>茨木市内</td></tr>
+      </table>
+      <div>
+        <h3 style="margin-bottom:12px">ご利用までの流れ</h3>
+        <div class="flow"><h3>介護認定をまだ受けていない方</h3>
+        <ol class="steps">
+          <li>市の介護保険の窓口か、居宅介護支援事業所のケアマネジャーにご相談ください。申請の手続きを代わりに行うこともできます。</li>
+          <li>後日、認定調査員がご自宅に伺います。認定の結果は郵便で届きます。</li>
+          <li>ケアマネジャーがケアプランをつくります。</li>
+          <li>見学・体験のあと、八重とご契約のうえ、ご利用開始です。</li>
+        </ol></div>
+        <div class="flow"><h3>介護認定を受けている方</h3>
+        <ol class="steps">
+          <li>担当のケアマネジャーにご相談ください。八重へ直接お電話いただいても大丈夫です。</li>
+          <li>見学・体験ができます。雰囲気を見てからお決めください。</li>
+          <li>ケアプランに八重を入れてもらい、ご契約のうえ、ご利用開始です。</li>
+        </ol></div>
+        <p class="note">ほかの事業所をお使いの方も、お気軽にご相談ください。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="community">
+  <div class="in">
+    <h2>地域とのつながり</h2>
+    <p>八重では、半年に1回、運営推進会議をひらいています。八重の様子をお伝えし、いただいたご意見を日々のケアに生かしています。</p>
+    <h3 style="margin:18px 0 8px">運営推進会議の記録</h3>
+    <ul class="recs" id="recs">
+      <li><time>2024/11/26</time><span>運営推進会議をひらきました。</span></li>
+      <li><time>2024/03/26</time><span>運営推進会議をひらきました。</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band" id="access">
+  <div class="in ac">
+    <div>
+      <h2>アクセス・お問い合わせ</h2>
+      <p>〒567-0802<br>大阪府茨木市総持寺駅前町11-15<br>山崎第8マンション1F</p>
+      <p>阪急京都線「総持寺駅」から徒歩3分</p>
+      <p style="margin:0">お電話</p>
+      <a class="big" href="tel:0726656168">072-665-6168</a>
+      <p style="margin-top:6px">FAX 072-665-6986</p>
+      <p>Instagram　<a href="https://www.instagram.com/ds.yae/">@ds.yae</a></p>
+    </div>
+    <div class="map">
+      <h3 style="margin-bottom:8px">地図</h3>
+      <img class="mapimg" src="map.jpg" alt="阪急総持寺駅から八重までの手描き地図。駅から徒歩3分です。" width="1000" height="708">
+      <a class="btn b2" href="https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E9%98%AA%E5%BA%9C%E8%8C%A8%E6%9C%A8%E5%B8%82%E7%B7%8F%E6%8C%81%E5%AF%BA%E9%A7%85%E5%89%8D%E7%94%BA11-15">Googleマップで見る</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="in">
+  <img src="logo.png" alt="八重 Yae">
+  <div>デイサービス八重（地域密着型通所介護・事業所番号 2794200747）<br>運営：株式会社一想生（ひとおもい）</div>
+</div></footer>
+
+<script>
+{
+  // 八重のスプレッドシート（ウェブに公開したCSV）のURLを入れると、お知らせが自動で入れ替わります。列: 日付, 内容
+  const NEWS_CSV = '';
+  // 運営推進会議の記録（列: 日付, 内容, 記録のURL）
+  const RECS_CSV = '';
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  if (NEWS_CSV) {
+    fetch(NEWS_CSV).then(r => r.text()).then(t => {
+      const rows = t.trim().split(/\r?\n/).slice(1).map(l => l.split(',')).filter(r => r[1]).slice(0, 5);
+      if (rows.length) document.getElementById('news').innerHTML = rows.map(r => `<li><time>${esc(r[0])}</time><span>${esc(r.slice(1).join(','))}</span></li>`).join('');
+    }).catch(() => {});
+  }
+  if (RECS_CSV) {
+    fetch(RECS_CSV).then(r => r.text()).then(t => {
+      const rows = t.trim().split(/\r?\n/).slice(1).map(l => l.split(',')).filter(r => r[1]);
+      const link = u => /^https:\/\//.test(u || '') ? ` <a href="${esc(u)}">記録を見る</a>` : '';
+      if (rows.length) document.getElementById('recs').innerHTML = rows.map(r => `<li><time>${esc(r[0])}</time><span>${esc(r[1])}${link(r[2])}</span></li>`).join('');
+    }).catch(() => {});
+  }
+}
+</script>
+</body>
+</html>
